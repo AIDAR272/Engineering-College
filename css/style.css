@@ -1,0 +1,84 @@
+/* Ensure content not hidden behind fixed navbar */
+body { padding-top: 70px; }
+
+/* Hero background image + overlay */
+.hero {
+  min-height: calc(60vh);
+  background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.35)), url('../images/hero-bg-1600.webp') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+/* Programs cards */
+.programs .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Make images responsive and visually consistent */
+.card .card-body { min-height: 120px; }
+
+/* Accessible visible skip link when focused */
+.visually-hidden-focusable {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.visually-hidden-focusable:focus {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 8px;
+  padding: 8px;
+  background: #fff;
+  color: #000;
+  z-index: 2000;
+}
+
+/* Back-to-top button (hidden by default) */
+#backToTop { position: fixed; right: 1rem; bottom: 1rem; display: none; }
+
+/* Ensure visible focus outlines */
+a:focus, button:focus { outline: 3px solid #ffd54f; outline-offset: 2px; }
+
+.card-img-top {
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-img-top:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hero {
+  min-height: 80vh;
+  background: linear-gradient(rgba(0,0,50,0.55), rgba(0,0,80,0.55)),
+    url('../assets/images/hero-campus.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #0d6efd;
+  border-color: #fff;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+
